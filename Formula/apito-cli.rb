@@ -5,21 +5,21 @@
 class ApitoCli < Formula
   desc "Apito CLI"
   homepage "https://apito.io"
-  version "0.5.13"
+  version "0.5.14"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/apito-io/cli/releases/download/v0.5.13/apito_0.5.13_darwin_amd64.tar.gz"
-      sha256 "c77966377f35ef9623191cce63bb8e71f67dc6ecb89e0eb6599b070d8a85b056"
+      url "https://github.com/apito-io/cli/releases/download/v0.5.14/apito_0.5.14_darwin_amd64.tar.gz"
+      sha256 "40fcb2adb444c2dd69a320cdcc31bb992f4478b7fcd153f7a66f3b929666729e"
 
       def install
         bin.install "apito"
       end
     end
     on_arm do
-      url "https://github.com/apito-io/cli/releases/download/v0.5.13/apito_0.5.13_darwin_arm64.tar.gz"
-      sha256 "f637fb746aaf8e73bb38d5a76650038354cb7ac95bf2f2ecd0b5dd7f5e0366b8"
+      url "https://github.com/apito-io/cli/releases/download/v0.5.14/apito_0.5.14_darwin_arm64.tar.gz"
+      sha256 "fe4dd2d45ff8f54faaf9d786cb4084aeaedad8778cbafd10d0de225e2c2fe7f3"
 
       def install
         bin.install "apito"
@@ -30,8 +30,8 @@ class ApitoCli < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/apito-io/cli/releases/download/v0.5.13/apito_0.5.13_linux_amd64.tar.gz"
-        sha256 "998b1d1be8466cc924fbc71ca49be8d57c50bfbc5f05d7fc95b665d01281dc58"
+        url "https://github.com/apito-io/cli/releases/download/v0.5.14/apito_0.5.14_linux_amd64.tar.gz"
+        sha256 "01d950bffc45c818d207c7242fe92a7af344020b057475e7a3d34032c68caa7f"
 
         def install
           bin.install "apito"
@@ -40,8 +40,8 @@ class ApitoCli < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/apito-io/cli/releases/download/v0.5.13/apito_0.5.13_linux_arm64.tar.gz"
-        sha256 "d81a9b6a78d21cc30710dade71b526de53e3a6a5943364be2a6bae79649d6476"
+        url "https://github.com/apito-io/cli/releases/download/v0.5.14/apito_0.5.14_linux_arm64.tar.gz"
+        sha256 "42363c89b4c382094a9d02a6f7a10fe19fd973487a1319d87618f689c5e912ce"
 
         def install
           bin.install "apito"
